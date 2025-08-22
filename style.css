@@ -1,0 +1,52 @@
+
+* {
+    text-align: center;
+}
+
+#menu{
+    height: 600px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    
+    
+}
+
+#container1{
+    background-color: #ffcc00;
+    display: flex;
+    justify-content: space-around;
+    flex: 1;
+    
+
+}
+#container2{
+    background-color: #66cbff;
+    display: flex;
+    justify-content: space-evenly;
+    flex: 1;
+    
+    
+
+}
+#container3{
+    background-color: #ff6766;
+    display: flex;
+    justify-content: space-around;
+    flex: 1;
+    
+
+}
+
+#container4{
+    flex: 0.1;
+    background-color: #99ff99;
+    
+
+}
+
+img {
+  width: 150px;
+  height: auto;
+}
